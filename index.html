@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+<meta charset="utf-8">
+<title>ស្រង់វត្តមាន ថ្នាក់ទី១១ O</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@400;500;700&display=swap">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--bg:#eef2f8;--card:#fff;--ink:#14213d;--mute:#667392;--line:#dde3ef;--hd:#1f3a93;--hd2:#2a4fc4;--gold:#ffc94d;
+--a:#e03e52;--ab:#fde6e9;--e:#2f7fe0;--eb:#e1eefc;--l:#d68a00;--lb:#fdf1d4;--p:#12a37c;--pb:#dcf5ed}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0d1324;--card:#172041;--ink:#eef1fb;--mute:#9aa5c9;--line:#27315a;--hd:#16224f;--hd2:#233a85;
+--a:#ff7487;--ab:#4a1d28;--e:#7db4f7;--eb:#17314f;--l:#f5b43a;--lb:#443411;--p:#3ad6a8;--pb:#12392f}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0d1324;--card:#172041;--ink:#eef1fb;--mute:#9aa5c9;--line:#27315a;--hd:#16224f;--hd2:#233a85;--a:#ff7487;--ab:#4a1d28;--e:#7db4f7;--eb:#17314f;--l:#f5b43a;--lb:#443411;--p:#3ad6a8;--pb:#12392f}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 "Kantumruy Pro","Noto Sans Khmer","Khmer OS",system-ui,sans-serif}
+.hero{background:var(--hd);color:#fff;padding:20px 16px 62px}
+.in{max-width:860px;margin:0 auto}
+.hero h1{margin:0;font-size:25px;line-height:1.4}
+.hero p{margin:2px 0 0;opacity:.8;font-size:14px}
+.main{max-width:860px;margin:-46px auto 0;padding:0 12px 130px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px;box-shadow:0 6px 24px rgba(20,33,61,.08)}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+input[type=date],input[type=search]{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:8px 12px}
+input[type=search]{flex:1;min-width:150px}
+.btn{font:inherit;font-weight:500;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:12px;padding:8px 14px;cursor:pointer}
+.btn.pri{background:var(--hd2);border-color:var(--hd2);color:#fff}
+button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.slots{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin-top:12px}
+.slot{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:12px;padding:6px 2px;font:inherit;font-size:15px;cursor:pointer;text-align:center;line-height:1.3;min-width:0}
+.slot small{display:block;color:var(--mute);font-size:11px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.slot[aria-pressed=true]{background:var(--hd2);border-color:var(--hd2);color:#fff}
+.slot[aria-pressed=true] small{color:#fff;opacity:.85}
+.subj{font-size:19px;font-weight:700;margin:12px 0 2px}
+.tabs{display:flex;gap:6px;margin:14px 0 0}
+.tab{flex:1;font:inherit;font-weight:500;padding:9px;border:0;border-radius:12px;background:transparent;color:var(--mute);cursor:pointer}
+.tab[aria-selected=true]{background:var(--card);color:var(--ink);box-shadow:0 2px 10px rgba(20,33,61,.1)}
+.hint{color:var(--mute);font-size:14px;margin:12px 4px 4px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:8px}
+@media(min-width:640px){.grid{grid-template-columns:repeat(3,1fr)}}
+.s{display:flex;align-items:center;gap:10px;text-align:left;font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:9px 10px;cursor:pointer;min-width:0;transition:background .15s,border-color .15s}
+.av{flex:0 0 38px;height:38px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:17px;background:var(--pb);color:var(--p)}
+.s[data-g="ប"] .av{background:var(--eb);color:var(--e)}
+.t{min-width:0;line-height:1.35}
+.t b{display:block;font-weight:500;font-size:15px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.t span{font-size:12px;color:var(--mute)}
+.s[data-s=a]{background:var(--ab);border-color:var(--a)}.s[data-s=a] .av{background:var(--a);color:#fff}.s[data-s=a] .t span{color:var(--a);font-weight:700}
+.s[data-s=e]{background:var(--eb);border-color:var(--e)}.s[data-s=e] .av{background:var(--e);color:#fff}.s[data-s=e] .t span{color:var(--e);font-weight:700}
+.s[data-s=l]{background:var(--lb);border-color:var(--l)}.s[data-s=l] .av{background:var(--l);color:#fff}.s[data-s=l] .t span{color:var(--l);font-weight:700}
+.bar{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid var(--line);padding:8px 12px calc(8px + env(safe-area-inset-bottom,0px));box-shadow:0 -6px 24px rgba(20,33,61,.1)}
+.bar .in{display:flex;align-items:center;gap:10px}
+.cnt{flex:1;display:flex;gap:12px;font-size:13px;color:var(--mute);flex-wrap:wrap;line-height:1.25}
+.cnt b{font-size:19px;display:block;color:var(--ink)}
+.cnt .ca b{color:var(--a)}.cnt .ce b{color:var(--e)}.cnt .cl b{color:var(--l)}.cnt .cp b{color:var(--p)}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:8px 6px;border-bottom:1px solid var(--line);text-align:center}
+th:nth-child(2),td:nth-child(2){text-align:left}
+th{color:var(--mute);font-weight:500}
+.foot{text-align:center;color:var(--mute);font-size:14px;margin:26px 0 0}
+.foot b{color:var(--ink)}
+dialog{border:1px solid var(--line);border-radius:18px;background:var(--card);color:var(--ink);width:min(560px,94vw);padding:18px}
+dialog::backdrop{background:rgba(10,14,30,.55)}
+textarea{width:100%;height:340px;font:inherit;font-size:15px;line-height:1.8;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:10px;resize:vertical}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="hero"><div class="in">
+<h1>ស្រង់វត្តមាន · ថ្នាក់ទី ១១ O</h1>
+<p>វិទ្យាល័យ នេត យ៉ង់ · ឆ្នាំសិក្សា ២០២៦-២០២៧ · សិស្ស ៤៩ នាក់</p>
+</div></div>
+
+<div class="main">
+<section class="card" aria-label="ជ្រើសរើសម៉ោង">
+<div class="row">
+<input type="date" id="d" aria-label="កាលបរិច្ឆេទ"><button class="btn" id="today">ថ្ងៃនេះ</button><span class="hint" style="margin:0" id="wd"></span>
+</div>
+<div class="slots" id="slots" role="group" aria-label="ម៉ោងសិក្សា"></div>
+<div class="subj" id="subj"></div>
+</section>
+
+<div class="tabs" role="tablist">
+<button class="tab" role="tab" id="t1" aria-selected="true">ស្រង់វត្តមាន</button>
+<button class="tab" role="tab" id="t2" aria-selected="false">សង្ខេបអវត្តមាន</button>
+</div>
+
+<div id="v1">
+<p class="hint">សិស្សទាំងអស់ចាប់ផ្តើមជា «វត្តមាន»។ ចុចលើឈ្មោះម្ដងៗ៖ ឥតច្បាប់ → សុំច្បាប់ → យឺត → វត្តមាន។</p>
+<div class="row" style="margin:6px 0">
+<input type="search" id="q" placeholder="ស្វែងរកឈ្មោះ" aria-label="ស្វែងរកឈ្មោះសិស្ស">
+<button class="btn" id="cpy">ចម្លងពីម៉ោងមុន</button>
+<button class="btn" id="clr">សម្អាត</button>
+</div>
+<div class="grid" id="grid"></div>
+</div>
+
+<div id="v2" hidden>
+<div class="card" style="margin-top:12px;overflow-x:auto">
+<table><thead><tr><th>ល.រ</th><th>ឈ្មោះ</th><th>ឥតច្បាប់</th><th>សុំច្បាប់</th><th>យឺត</th></tr></thead><tbody id="sum"></tbody></table>
+</div>
+</div>
+
+<p class="foot">បង្កើតដោយ <b>សុខ រតនា</b> · សម្រាប់ថ្នាក់ទី ១១ O វិទ្យាល័យ នេត យ៉ង់</p>
+</div>
+
+<div class="bar"><div class="in">
+<div class="cnt" id="cnt"></div>
+<button class="btn pri" id="rep">របាយការណ៍</button>
+</div></div>
+
+<dialog id="dlg">
+<h2 style="margin:0 0 8px;font-size:19px">របាយការណ៍វត្តមាន</h2>
+<textarea id="txt" readonly></textarea>
+<div class="row" style="margin-top:10px">
+<button class="btn pri" id="cp">ចម្លង</button><button class="btn" id="cl">បិទ</button><span class="hint" style="margin:0" id="cpm"></span>
+</div>
+</dialog>
+
+<script>
+const S=[["ខាត់ ធាវុត្ថា","ប"],["ជា យីមចូវ","ស"],["សែម សុភ័ក្រ","ស"],["រ៉យ រ៉ាយុ","ប"],["ស៊ុន ស្រីយ៉ា","ស"],["ស៊ុយ តាំងអេង","ប"],["សារ៉ែន មាលី","ស"],["សាំង ថារិទ្ធិ","ប"],["សឿន សៀកអុី","ស"],["សាង និស្ស័យ","ស"],["ផា បញ្ញា","ប"],["រ៉យ ប៉ាណាន់","ស"],["ស៊ុន សារ៉ានយ៉ា","ស"],["សិទ្ធ កញ្ញាវត្តី","ស"],["សុខ រស្មី","ស"],["សុខ វណ្ណៈ","ប"],["សែន មាន","ប"],["សៃ ដេវីដ","ប"],["សាវឿត សារ៉ាត់","ប"],["សុខ វិសាល","ប"],["សុគុណ កាណា","ប"],["សូ ស្រីលុច","ស"],["សូត យ៉ាទី","ស"],["សួម រចនា","ស"],["ឡែម ស្រីណាន","ស"],["សាមុត រត្តនី","ស"],["សុខ ច័ន្ទភារ៉ា","ប"],["សុខណា នីតឆាណាត់","ស"],["សូត្រ ជីវ័នដាវ៉ាន់","ស"],["សឿន វាសនា","ប"],["ស្រី អិនជី","ស"],["ស្រេង គីមអុីមីង","ប"],["ហ៊ាង គីមឡៅ","ប"],["ស៊ួ ថារិទ្ធិ","ប"],["សារ៉ា អុីលិញ","ស"],["សារឿន ស្រីណេ","ស"],["សុក សុម៉ាលី","ស"],["សុខ ភីនុត","ប"],["សុខ រតនា","ប"],["សំណាង វណ្ណដាវ","ស"],["សំណាង សុខហៃ","ប"],["សុខលេង ជីអឺ","ស"],["សុគន្ធ សេដ្ឋាថេត","ប"],["សេង ប៊ុនហៃ","ប"],["សេង ព្រីយ៉ា","ស"],["សេង លក្ខិណា","ស"],["ស្មាន ចាសស្មីន","ប"],["ហម គឹមឈៀង","ប"],["សំណាង ស្រីកែវ","ស"]];
+const N=S.length;
+const SL=["7-8","8-9","9-10","10-11","2-3","3-4"];
+const TT={1:["អក្សរសាស្ត្រខ្មែរ","អក្សរសាស្ត្រខ្មែរ","រូបវិទ្យា","រូបវិទ្យា","គីមីវិទ្យា","គីមីវិទ្យា"],
+2:["អក្សរសាស្ត្រខ្មែរ","អក្សរសាស្ត្រខ្មែរ","កសិកម្ម","ប្រឹក្សាអាជីព","បណ្ណាល័យ","បណ្ណាល័យ"],
+3:["ផែនដីវិទ្យា","ផែនដីវិទ្យា","ប្រវត្តិវិទ្យា","ប្រវត្តិវិទ្យា","គណិតវិទ្យា","គណិតវិទ្យា"],
+4:["អក្សរសាស្ត្រខ្មែរ","គណិតវិទ្យា","ភូមិវិទ្យា","ភូមិវិទ្យា","កីឡា","កីឡា"],
+5:["ភាសាអង់គ្លេស","ភាសាអង់គ្លេស","ព័ត៌មានវិទ្យា","ព័ត៌មានវិទ្យា","សីលធម៌-ពលរដ្ឋ","សីលធម៌-ពលរដ្ឋ"],
+6:["ជីវវិទ្យា","ជីវវិទ្យា","","","",""]};
+const WD=["អាទិត្យ","ច័ន្ទ","អង្គារ","ពុធ","ព្រហស្បតិ៍","សុក្រ","សៅរ៍"];
+const LB={a:"ឥតច្បាប់",e:"សុំច្បាប់",l:"យឺត"};
+const NEXT={"":"a",a:"e",e:"l",l:""};
+const KEY="att11o-v2";
+let db={},slot=0;
+try{db=JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){db={}}
+const $=id=>document.getElementById(id);
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(db))}catch(e){}};
+const iso=d=>{const z=n=>String(n).padStart(2,"0");return d.getFullYear()+"-"+z(d.getMonth()+1)+"-"+z(d.getDate())};
+const dow=()=>new Date($("d").value+"T00:00:00").getDay();
+const key=(s=slot)=>$("d").value+"|"+s;
+const rec=()=>db[key()]||{};
+const km=n=>String(n).replace(/\d/g,c=>"០១២៣៤៥៦៧៨៩"[c]);
+const ini=n=>(n.split(" ")[1]||n)[0];
+
+function render(){
+  const day=dow(),t=TT[day]||[],r=rec(),q=$("q").value.trim();
+  $("wd").textContent="ថ្ងៃ"+WD[day];
+  $("slots").innerHTML=SL.map((s,i)=>`<button class="slot" aria-pressed="${i===slot}" data-i="${i}">${km(s)}<small>${t[i]||"—"}</small></button>`).join("");
+  $("subj").textContent=t[slot]?t[slot]:(day===0?"ថ្ងៃអាទិត្យ មិនមានម៉ោងសិក្សា":"គ្មានម៉ោងសិក្សា");
+  let h="";
+  S.forEach(([n,g],i)=>{
+    if(q&&!n.includes(q))return;
+    const s=r[i]||"";
+    h+=`<button class="s" data-i="${i}" data-s="${s}" data-g="${g}" aria-label="${n} ${s?LB[s]:"វត្តមាន"}"><span class="av">${ini(n)}</span><span class="t"><b>${n}</b><span>${s?LB[s]:km(i+1)}</span></span></button>`;
+  });
+  $("grid").innerHTML=h||'<p class="hint">រកមិនឃើញឈ្មោះនេះទេ។</p>';
+  const c={a:0,e:0,l:0};for(const i in r)c[r[i]]++;
+  $("cnt").innerHTML=`<div class="cp"><b>${N-c.a-c.e}</b>វត្តមាន</div><div class="ca"><b>${c.a}</b>ឥតច្បាប់</div><div class="ce"><b>${c.e}</b>សុំច្បាប់</div><div class="cl"><b>${c.l}</b>យឺត</div>`;
+  if(!$("v2").hidden)renderSum();
+}
+function renderSum(){
+  const T=S.map(()=>({a:0,e:0,l:0}));
+  for(const k in db)for(const i in db[k])T[i][db[k][i]]++;
+  const o=S.map((s,i)=>i).sort((x,y)=>T[y].a-T[x].a||T[y].e-T[x].e||x-y);
+  $("sum").innerHTML=o.map(i=>`<tr><td>${i+1}</td><td>${S[i][0]}</td><td style="color:var(--a);font-weight:700">${T[i].a||"-"}</td><td>${T[i].e||"-"}</td><td>${T[i].l||"-"}</td></tr>`).join("");
+}
+$("grid").addEventListener("click",e=>{
+  const b=e.target.closest(".s");if(!b)return;
+  const i=b.dataset.i,k=key(),r=db[k]=db[k]||{},n=NEXT[r[i]||""];
+  if(n)r[i]=n;else delete r[i];
+  if(!Object.keys(r).length)delete db[k];
+  save();render();
+});
+$("slots").addEventListener("click",e=>{const b=e.target.closest(".slot");if(b){slot=+b.dataset.i;render()}});
+$("q").oninput=render;
+$("d").onchange=render;
+$("today").onclick=()=>{$("d").value=iso(new Date());render()};
+$("cpy").onclick=()=>{
+  if(slot===0)return;
+  const p=db[key(slot-1)];if(!p)return;
+  db[key()]=JSON.parse(JSON.stringify(p));save();render();
+};
+$("clr").onclick=()=>{
+  const b=$("clr");
+  if(b.dataset.arm){delete db[key()];save();b.dataset.arm="";b.textContent="សម្អាត";render()}
+  else{b.dataset.arm=1;b.textContent="ចុចម្ដងទៀត";setTimeout(()=>{b.dataset.arm="";b.textContent="សម្អាត"},3000)}
+};
+function tab(n){
+  $("v1").hidden=n!==1;$("v2").hidden=n!==2;
+  $("t1").setAttribute("aria-selected",n===1);$("t2").setAttribute("aria-selected",n===2);
+  render();
+}
+$("t1").onclick=()=>tab(1);$("t2").onclick=()=>tab(2);
+$("rep").onclick=()=>{
+  const t=TT[dow()]||[],r=rec(),p=$("d").value.split("-"),dt=(+p[2])+"/"+(+p[1])+"/"+p[0];
+  const L=k=>S.map((x,i)=>r[i]===k?x[0]:null).filter(Boolean);
+  const a=L("a"),e=L("e"),l=L("l"),ab=a.length+e.length;
+  const sec=(ic,nm,x)=>x.length?`${ic} ${nm} (${x.length} នាក់)៖\n`+x.map((n,j)=>`   ${j+1}. ${n}`).join("\n"):`${ic} ${nm} (0 នាក់)៖ គ្មាន`;
+  let s=`📋 របាយការណ៍វត្តមានថ្នាក់ទី ១១ O\n📅 ថ្ងៃទី៖ ${dt} (${slot<4?"ពេលព្រឹក":"ពេលរសៀល"})\n🕐 ម៉ោង៖ ${SL[slot]}${t[slot]?" · "+t[slot]:""}\n\n👥 សិស្សសរុប៖ ${N} នាក់\n✅ វត្តមាន៖ ${N-ab} នាក់\n❌ អវត្តមានសរុប៖ ${ab} នាក់\n\n`+sec("🟡","សុំច្បាប់",e)+"\n\n"+sec("🔴","ឥតច្បាប់",a);
+  if(l.length)s+="\n\n"+sec("🟠","យឺត",l);
+  $("txt").value=s;$("cpm").textContent="";$("dlg").showModal();
+};
+$("cp").onclick=()=>{
+  $("txt").select();
+  (navigator.clipboard?navigator.clipboard.writeText($("txt").value):Promise.reject()).then(()=>$("cpm").textContent="បានចម្លង",()=>{try{document.execCommand("copy");$("cpm").textContent="បានចម្លង"}catch(e){$("cpm").textContent="សូមចម្លងដោយដៃ"}});
+};
+$("cl").onclick=()=>$("dlg").close();
+
+$("d").value=iso(new Date());
+const mi=new Date().getHours()*60+new Date().getMinutes();
+slot=[420,480,540,600,840,900].reduce((a,s,i)=>mi>=s?i:a,0);
+render();
+</script>
+</body>
+</html>
